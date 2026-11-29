@@ -77,3 +77,7 @@ automaticamente.
 | Apagar | Backspace | ⌫ ou botão B |
 | Aleatório | — | alavanca ou botão ALEATÓRIO |
 | Pronto | Enter | botão A ou PRONTO |
+
+## Licença
+
+[PolyForm Noncommercial 1.0.0](LICENSE.md): livre para usar, estudar e modificar para fins não comerciais. Uso comercial ou venda não é permitido sem autorização.
